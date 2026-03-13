@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(winget install:*)",
+      "Bash(sed -i 's/error: \\(_, __\\) => const SizedBox.shrink\\(\\)/error: \\(_, _x\\) => const SizedBox.shrink\\(\\)/g' lib/presentation/screens/home/home_screen.dart)",
+      "Bash(sed -i 's/separatorBuilder: \\(_, __\\) =>/separatorBuilder: \\(_, _i\\) =>/g' lib/presentation/screens/activities/activities_screen.dart)",
+      "Bash(C:/flutter/flutter/bin/flutter build:*)",
+      "Bash(C:/flutter/flutter/bin/flutter install:*)",
+      "Bash(C:/flutter/flutter/bin/flutter analyze:*)"
+    ]
+  }
+}

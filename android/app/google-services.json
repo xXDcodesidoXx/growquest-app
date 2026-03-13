@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1022540102367",
+    "project_id": "growquest-45d1b",
+    "storage_bucket": "growquest-45d1b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1022540102367:android:ad04fef3f9c9ddac73876a",
+        "android_client_info": {
+          "package_name": "com.growquest.growquest"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1022540102367-mhaveqb6a3s9g7v79an9hckjcvulpnkl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.growquest.growquest",
+            "certificate_hash": "4476a5113c7a1376533d5e549271f5111a68e3fb"
+          }
+        },
+        {
+          "client_id": "1022540102367-6hgpdkvs5r7s4p0b96v81i171noajfv5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDEHtIbANgSw6o01gSiwUnA002vJa7V2E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1022540102367-6hgpdkvs5r7s4p0b96v81i171noajfv5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,52 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+  <!-- Outer glow aura (transparent gold) -->
+  <path
+      android:fillColor="#33FFD700"
+      android:pathData="M54,54m-46,0a46,46 0,1 1,92 0a46,46 0,1 1,-92 0"/>
+
+  <!-- Dark gold outer ring -->
+  <path
+      android:fillColor="#B8860B"
+      android:pathData="M54,54m-37,0a37,37 0,1 1,74 0a37,37 0,1 1,-74 0"/>
+
+  <!-- Bright gold mid ring -->
+  <path
+      android:fillColor="#FFD700"
+      android:pathData="M54,54m-31,0a31,31 0,1 1,62 0a31,31 0,1 1,-62 0"/>
+
+  <!-- Light gold inner circle -->
+  <path
+      android:fillColor="#FFE84D"
+      android:pathData="M54,54m-25,0a25,25 0,1 1,50 0a25,25 0,1 1,-50 0"/>
+
+  <!-- White checkmark -->
+  <path
+      android:fillColor="#FFFFFFFF"
+      android:pathData="M38,58 L45,65 L53,68 L70,47 L65,41 L51,62 L44,54 Z"/>
+
+  <!-- Top 4-point star sparkle (gold) -->
+  <path
+      android:fillColor="#FFD700"
+      android:pathData="M54,6 L57,10 L61,13 L57,16 L54,20 L51,16 L47,13 L51,10 Z"/>
+
+  <!-- Bottom-right sparkle -->
+  <path
+      android:fillColor="#FFAA00"
+      android:pathData="M81,73 L83,75.5 L86,78 L83,80.5 L81,83 L79,80.5 L76,78 L79,75.5 Z"/>
+
+  <!-- Bottom-left sparkle -->
+  <path
+      android:fillColor="#FFAA00"
+      android:pathData="M27,73 L29,75.5 L32,78 L29,80.5 L27,83 L25,80.5 L22,78 L25,75.5 Z"/>
+
+  <!-- Top-right accent star -->
+  <path
+      android:fillColor="#88FFD700"
+      android:pathData="M82,28 L83.2,31.5 L87,28 L83.2,32.5 L82,36 L80.8,32.5 L77,28 L80.8,31.5 Z"/>
+
+</vector>

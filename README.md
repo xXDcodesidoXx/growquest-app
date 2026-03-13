@@ -1,21 +1,17 @@
-# GrowQuest Android App
+# GrowQuest
 
-This is the Android application for the GrowQuest project, which aims to provide an engaging platform for users to explore and complete various quests.
+A new Flutter project.
 
-## Features
-- Interactive user interface
-- Quest management
-- User progress tracking
-- Notifications and reminders
+## Getting Started
 
-## Installation
-To install the GrowQuest Android app, download the APK from our releases page or build it from the source using Android Studio.
+This project is a starting point for a Flutter application.
 
-## Usage
-Once installed, open the app and create an account or log in to start your adventure!
+A few resources to get you started if this is your first Flutter project:
 
-## Contributing
-We welcome contributions to the GrowQuest project! Please see our contributing guidelines for more details.
+- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
+- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
 
-## License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
